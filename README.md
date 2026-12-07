@@ -24,15 +24,7 @@ Create a local `.env` file from the template:
 Copy-Item .env.example .env
 ```
 
-Edit `.env` and replace the placeholders with your own test environment values. The test configuration requires:
-
-- `environment` — environment name; defaults to `Stage`
-- `<environment>_URL` — for example, `Stage_URL` when `environment=Stage`
-- `Customer`
-- `Ref_RM`
-- `signature`
-
-Optional report settings are also listed in `.env.example`. Do not commit `.env` or real credentials.
+Edit `.env` and replace the placeholders with your own test environment values. 
 
 Install the Chromium browser used by the tests:
 
