@@ -1,0 +1,14 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/reports/
+/playwright/.cache/
+/playwright/.auth/
+auth.json
+auth-*.json
+.env
+.env.*
+!.env.example

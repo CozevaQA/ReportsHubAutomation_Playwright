@@ -1,0 +1,29 @@
+{
+  "name": "cozeva_settingspageautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:reports-hub": "playwright test tests/reportsHub.spec.ts",
+    "report:generate": "tsx src/generate-report/generate-html-report.ts",
+    "email:report": "tsx src/generate-report/send-report-email.ts",
+    "test:reports-hub:report": "npm run test:reports-hub & npm run report:generate & npm run email:report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^26.5.1",
+    "@types/nodemailer": "^8.0.2",
+    "dotenv": "^17.4.2",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@google/genai": "^2.19.0",
+    "exceljs": "^4.4.0",
+    "nodemailer": "^10.0.10"
+  }
+}
