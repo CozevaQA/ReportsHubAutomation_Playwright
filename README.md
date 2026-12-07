@@ -28,8 +28,6 @@ Edit `.env` and replace the placeholders with your own test environment values. 
 
 - `environment` — environment name; defaults to `Stage`
 - `<environment>_URL` — for example, `Stage_URL` when `environment=Stage`
-- `CSUser`
-- `CS2Password`
 - `Customer`
 - `Ref_RM`
 - `signature`
