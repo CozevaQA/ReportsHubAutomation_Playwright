@@ -14,7 +14,7 @@ Clone the repository and install dependencies:
 
 ```powershell
 git clone https://github.com/CozevaQA/ReportsHubAutomation_Playwright.git
-cd REPO
+cd ReportsHubAutomation_Playwright
 npm ci
 ```
 
